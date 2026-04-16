@@ -1,0 +1,35 @@
+# Python environments
+.env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ACE-Step local install
+ACE-Step-1.5/
+
+# Audio files — dataset audio stays local / on Modal volumes
+Binadataset/AI-generated_songs/
+Binadataset/Real_songs/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aac
+
+# BPM CSVs generated alongside audio
+*_bpm.csv
+
+# Gradio test outputs
+gradio_outputs_test_1/
+gradio_outputs_test_2/
+
+# Claude workspace
+.claude/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
